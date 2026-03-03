@@ -1,0 +1,38 @@
+# Temp files
+.tmp/
+*.pyc
+__pycache__/
+
+# Environment
+.env
+credentials.json
+token.json
+
+# Agent/IDE files
+.agent/
+.agents/
+.gemini/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# PDFs (source files, not needed in deploy)
+*.pdf
+
+# Python scripts (not needed for web app)
+extract.py
+execution/
+directives/
+GEMINI.md
+
+# other
+nami menu.txt
+logo nami.pdf
+nami 1.pdf
+nami brandbook.pdf
+nami back.pdf
+nami prototype.pdf
+меню бара.pdf
+барная карта.pdf
+
